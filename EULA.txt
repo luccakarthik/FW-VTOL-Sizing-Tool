@@ -1,0 +1,235 @@
+KARTHIK'S FW-VTOL SIZING TOOL
+END-USER LICENSE AGREEMENT (EULA)
+
+Version 1.1.0
+Copyright © 2026 Karthik Rajendran
+All rights reserved.
+
+IMPORTANT — PLEASE READ
+
+This End-User License Agreement ("Agreement") governs the use of
+Karthik's FW-VTOL Sizing Tool ("Software"), including the compiled
+application, installer, documentation, examples, reports, and related
+materials.
+
+By installing, accessing, or using the Software, you acknowledge that you
+have read and understood this Agreement and agree to be bound by its terms.
+If you do not agree with these terms, do not install or use the Software.
+
+1. PURPOSE AND INTENDED USE
+
+The Software is provided as an engineering and educational tool for
+preliminary conceptual sizing, performance analysis, configuration
+comparison, trade studies, and related engineering calculations for
+fixed-wing and VTOL unmanned aircraft systems (UAVs).
+
+The Software is intended for conceptual and educational use only. Results
+must be independently reviewed and validated by a suitably qualified
+engineer before being used for design decisions, manufacturing, flight
+testing, certification, safety-critical operations, regulatory submissions,
+or any other operational purpose.
+
+The Software is not a substitute for detailed aerodynamic analysis,
+structural analysis, propulsion validation, flight testing, certification,
+or professional engineering judgment.
+
+2. LICENSE
+
+The Software is provided to authorized users without a license fee.
+
+Subject to this Agreement, the author grants you a limited, non-exclusive,
+non-transferable, revocable right to install and use the Software for
+educational, evaluation, research, and internal engineering purposes.
+
+No ownership of the Software or its underlying intellectual property is
+transferred to you.
+
+3. INTELLECTUAL PROPERTY
+
+The Software, including its source code, compiled code, algorithms,
+engineering methods, calculations, graphical interface, documentation,
+build materials, branding, artwork, and other original materials, is the
+property of Karthik Rajendran or its respective rights holders.
+
+All rights not expressly granted by this Agreement are reserved.
+
+4. RESTRICTIONS
+
+Without prior written permission from the author, you must not:
+
+• Copy, reproduce, publish, or redistribute the Software or installer.
+• Sell, sublicense, rent, lease, or commercially redistribute the Software.
+• Modify, adapt, or create derivative versions of the Software for
+  redistribution.
+• Remove or alter copyright, attribution, license, or ownership notices.
+• Republish the Software, in whole or in part, on another website,
+  repository, application store, file-sharing service, or distribution
+  platform.
+• Use the Software as the basis for a competing software product or
+  engineering tool.
+• Attempt to obtain or distribute the original source code, proprietary
+  algorithms, or protected engineering implementation through
+  decompilation, disassembly, reverse engineering, or similar means,
+  except to the extent such activity cannot lawfully be restricted under
+  applicable law.
+
+You may keep a backup copy solely for your own authorized use, provided
+that the copy remains subject to this Agreement.
+
+5. ENGINEERING RESULTS AND RESPONSIBILITY
+
+The Software produces conceptual engineering calculations based on the
+inputs, assumptions, models, correlations, and configuration selected by
+the user.
+
+The author does not guarantee that any result is suitable for a particular
+aircraft, mission, environment, customer requirement, or regulatory
+condition.
+
+You are solely responsible for:
+
+• Reviewing all assumptions and inputs.
+• Checking the engineering validity of the results.
+• Performing appropriate detailed design and verification.
+• Confirming structural, aerodynamic, propulsion, stability, control,
+  thermal, electrical, software, and operational requirements.
+• Ensuring compliance with all applicable laws, regulations, export
+  controls, airworthiness requirements, and organizational procedures.
+• Determining whether any information used with the Software is subject
+  to confidentiality, NDA, export-control, security, or other restrictions.
+
+6. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, TO THE MAXIMUM EXTENT PERMITTED BY
+APPLICABLE LAW.
+
+THE AUTHOR DOES NOT WARRANT THAT THE SOFTWARE OR ITS RESULTS WILL BE
+ERROR-FREE, COMPLETE, ACCURATE, AVAILABLE, OR SUITABLE FOR ANY PARTICULAR
+PURPOSE.
+
+7. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHOR SHALL NOT
+BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR
+BUSINESS-RELATED LOSS ARISING FROM OR RELATED TO THE USE OF, OR
+RELIANCE ON, THE SOFTWARE OR ITS RESULTS.
+
+This includes, without limitation, loss arising from aircraft design,
+manufacturing, testing, operation, mission performance, equipment
+selection, business decisions, or reliance on calculated results.
+
+8. ANONYMOUS USAGE INFORMATION
+
+To understand adoption of the Software and improve future versions, the
+Software may transmit limited anonymous application-usage information
+when the application is used.
+
+The normal usage information may include:
+
+• A randomly generated anonymous installation identifier.
+• Application/build version.
+• First launch and application-start events.
+• Use of major application features, such as sizing, trade study, Excel
+  export, and PDF export.
+• Limited non-sensitive event information required to understand feature
+  usage.
+
+Normal usage analytics are not intended to collect the user's name, email
+address, project files, PDF reports, Excel reports, aircraft geometry, or
+detailed engineering design inputs.
+
+The author will not intentionally use normal usage analytics to identify
+individual users.
+
+9. SHARING OF SIZING CASES
+
+After a sizing calculation, the Software may offer the user an option to
+share that particular sizing case with the developer.
+
+Sharing a sizing case is separate from normal usage analytics.
+
+A user may choose not to share a case. The Software also provides a
+preference under the Help menu that allows the user to:
+
+• Be asked after each completed sizing.
+• Disable sharing of sizing cases.
+• Automatically share future sizing cases.
+
+When a user chooses to share a case, the information transmitted may
+include the engineering inputs and calculated results associated with that
+case.
+
+Users must not share information that they are prohibited from disclosing,
+including confidential company information, customer information,
+export-controlled information, classified information, proprietary
+aircraft designs, or information subject to an NDA or other contractual
+restriction.
+
+The author is not responsible for a user's decision to share information
+that the user is not authorized to disclose.
+
+10. INTERNET CONNECTIVITY
+
+Anonymous usage analytics and voluntarily shared sizing cases require an
+internet connection.
+
+If the internet connection is unavailable, the core engineering functions
+of the Software are intended to continue operating normally, subject to
+the functionality of the particular build.
+
+11. TERMINATION
+
+This Agreement is effective until terminated.
+
+The author may terminate the permission to use or distribute the Software
+if you materially violate this Agreement.
+
+Upon termination, you must stop using and distributing the Software and
+delete unauthorized copies in your possession.
+
+12. THIRD-PARTY SOFTWARE
+
+The Software may include or depend upon third-party libraries and
+components. Such components remain subject to their respective licenses
+and terms where applicable.
+
+Nothing in this Agreement is intended to remove or override rights granted
+to you by applicable third-party open-source licenses.
+
+13. EDUCATIONAL AND CONCEPTUAL DISCLAIMER
+
+This Software is not an approved aircraft design, airworthiness tool,
+certification tool, flight-control system, safety-critical system, or
+regulatory compliance system.
+
+A result produced by the Software must never, by itself, be treated as
+evidence that an aircraft is safe to fly.
+
+Any aircraft built or operated using information derived from this
+Software must undergo appropriate independent engineering review,
+testing, risk assessment, and authorization.
+
+14. CHANGES TO THE SOFTWARE
+
+The author may modify, update, improve, discontinue, or replace the
+Software or individual features at any time.
+
+Future versions may contain different functionality or terms.
+
+15. GOVERNING LAW
+
+This Agreement shall be interpreted in accordance with applicable law.
+Any rights or remedies available to either party that cannot legally be
+waived remain unaffected.
+
+16. CONTACT / AUTHOR
+
+Software Author:
+Karthik Rajendran
+
+Karthik's FW-VTOL Sizing Tool
+Copyright © 2026 Karthik Rajendran
+All rights reserved.
+
+END OF LICENSE AGREEMENT
